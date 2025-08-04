@@ -1,0 +1,7 @@
+{
+  "name": "Snippet Injector",
+  "main": "plugin.js",
+  "version": "0.0.1",
+  "author": "Nathaniel",
+  "description": "Inject PHP and JS snippets into the editor"
+}
